@@ -1,6 +1,6 @@
 {
   "nome_fantasia": "Lá na Roça",
-  "whatsapp_pedidos": "5584991290653",
+  "whatsapp_pedidos": "5584994255807",
   "aceitar_pedido_online": true,
   "aberto": true,
   "aceitando_pedidos": true,
@@ -742,7 +742,7 @@
     {
       "id": 24,
       "nome": "Pastelão",
-      "ativo": false,
+      "ativo": true,
       "limite_acrescimos": null,
       "itens": [
         {
@@ -1038,7 +1038,7 @@
     {
       "id": 535,
       "nome": "Prato Feito (PF) e Porções",
-      "ativo": true,
+      "ativo": false,
       "limite_acrescimos": null,
       "itens": [
         {
@@ -1116,7 +1116,7 @@
     {
       "id": 1,
       "nome": "Self-service",
-      "ativo": false,
+      "ativo": true,
       "limite_acrescimos": null,
       "itens": [
         {
@@ -1231,5 +1231,5 @@
     }
   ],
   "link_publico_ativo": true,
-  "link_publico_url": "https://mpegs-advertisement-glasses-gaps.trycloudflare.com"
+  "link_publico_url": "https://cool-itself-forecasts-parking.trycloudflare.com"
 }
